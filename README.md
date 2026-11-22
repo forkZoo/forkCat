@@ -112,7 +112,7 @@ If you prefer to use Claude:
 
 <!-- CAT_STATS_START -->
 - **Generation**: 1
-- **Age**: 374 days
+- **Age**: 375 days
 - **Mutations**: 44
 - **Rarity Score**: 38.3/100
 <!-- CAT_STATS_END -->
