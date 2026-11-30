@@ -1,8 +1,8 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "5f09f067a38173d5",
-  "mutation_count": 46,
+  "dna_hash": "ddbe225031eb0e42",
+  "mutation_count": 47,
   "birth_timestamp": 7824,
   "traits": {
     "body_color": {
@@ -11,9 +11,9 @@
       "gene_sequence": "d47133ea"
     },
     "face_expression": {
-      "value": "cosmic",
+      "value": "enlightened",
       "rarity": "legendary",
-      "gene_sequence": "5ec4987e"
+      "gene_sequence": "3fc73d5b"
     },
     "accessory": {
       "value": "simple_hat",
