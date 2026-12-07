@@ -1,8 +1,8 @@
 {
-  "dna_hash": "30856741abce164b",
+  "dna_hash": "98973bd7fe7abd8e",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 52,
+  "mutation_count": 54,
   "rarity_score": 33.33333333333333,
   "parent_id": null,
   "traits": {
@@ -27,9 +27,9 @@
       "rarity": "rare"
     },
     "special": {
-      "value": "glow",
+      "value": "sparkles",
       "rarity": "uncommon"
     }
   },
-  "last_updated": "2026-12-06T05:21:12.690509"
+  "last_updated": "2026-12-07T05:44:25.941078"
 }
