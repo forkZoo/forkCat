@@ -112,9 +112,9 @@ If you prefer to use Claude:
 
 <!-- CAT_STATS_START -->
 - **Generation**: 1
-- **Age**: 410 days
-- **Mutations**: 60
-- **Rarity Score**: 38.3/100
+- **Age**: 411 days
+- **Mutations**: 62
+- **Rarity Score**: 48.3/100
 <!-- CAT_STATS_END -->
 
 ## Family Tree
